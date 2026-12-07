@@ -5,9 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=9453E3&center=true&vCenter=true&repeat=true&width=760&height=40&lines=building+things+that+automate+the+boring+parts" alt="Typing Animation" />
 
 <p>
-<img src="https://img.shields.io/badge/Projects%20Shipped-5%2B-9453E3?style=flat-square" alt="Projects Shipped" />
+<img src="https://img.shields.io/badge/Public%20Projects-3-9453E3?style=flat-square" alt="Public Projects" />
 <img src="https://img.shields.io/badge/Open%20Source%20Libraries-1-9453E3?style=flat-square" alt="Open Source Libraries" />
-<img src="https://img.shields.io/badge/Technical%20Notes-~900%20pages-9453E3?style=flat-square" alt="Technical Notes Written" />
 </p>
 
 </div>
@@ -41,7 +40,7 @@ I didn't come into this through a CS degree — I came in through building thing
 
 | Area | Tools | Comfort |
 |:---:|:---:|:---:|
-| Core | Python, SQL, Git | ▰▰▰▰▰ |
+| Core | Python, SQL (SQLite, SQL Server), Git, pytest | ▰▰▰▰▰ |
 | ML / DL | PyTorch, TensorFlow, Scikit-learn | ▰▰▰▰▱ |
 | LLM / RAG | LangChain, prompt & context engineering | ▰▰▰▱▱ |
 | Infra (learning now) | Linux (Ubuntu), Docker, CI/CD | ▰▰▱▱▱ |
@@ -53,27 +52,42 @@ I didn't come into this through a CS degree — I came in through building thing
 
 ### 📦 projects (the honest version)
 
+**Public code**
+
+<details open>
+<summary><strong>production-tracker</strong> — shop-floor tracking for machine parts, from order to completion</summary>
+<br>
+
+A desktop app with a Persian (RTL) interface. Every part has a tree-shaped process plan; an order creates one job per step, each operator records quantities and times at their workstation, and finishing a step unlocks the next one. Three layers (UI → services → SQL), 280+ pytest tests on a real in-memory SQLite database, bilingual docs and a changelog.
+
+`Python` `Flet` `SQLite` `Pytest` `uv`
+
+&nbsp;&nbsp;[repo →](https://github.com/AliAminiCode/production-tracker)
+</details>
+
+<details>
+<summary><strong>flet-persian-datepicker</strong> — open source, on PyPI</summary>
+<br>
+
+Flet's built-in date picker is Gregorian-only, so I built a Jalali (Persian) one with Persian numerals, RTL layout, typed input and keyboard shortcuts, and published it as `persian-datepicker`. It is used in production-tracker.
+
+`Python` `Flet` `Jalali Calendar`
+
+&nbsp;&nbsp;[repo →](https://github.com/AliAminiCode/flet-persian-datepicker)
+</details>
+
 <details>
 <summary><strong>Spam-Detector</strong> — NLP spam classifier with a real UI</summary>
 <br>
 
-Compared 6 classical ML models; SVM won with F1 0.94. Shipped as an installable desktop app, not just a notebook.
+Compared 6 classical ML models; SVM won with F1 0.94. Shipped as a desktop app with a standalone offline executable, not just a notebook.
 
 `Python` `Scikit-learn` `NLTK` `Flet` `Pytest`
 
 &nbsp;&nbsp;[repo →](https://github.com/AliAminiCode/Spam-Detector)
 </details>
 
-<details>
-<summary><strong>flet-persian-datepicker</strong> — open source, filling a gap</summary>
-<br>
-
-The first Jalali (Persian) calendar date-picker for the Flet framework — didn't exist, so I built and published it.
-
-`Python` `Flet` `Jalali Calendar`
-
-&nbsp;&nbsp;[repo →](https://github.com/AliAminiCode/flet-persian-datepicker)
-</details>
+**Private or unfinished** (no public code)
 
 <details>
 <summary><strong>Structured RAG & LLM Financial Reporting System</strong> — client project, code proprietary</summary>
@@ -106,7 +120,7 @@ Explored and benchmarked various forecasting approaches for gold price trends (X
 
 ### 🔭 right now
 
-Leveling up my infra skills — Linux (Ubuntu), Docker, CI/CD.
+Leveling up my infra skills — Linux (Ubuntu), Docker, CI/CD (starting with GitHub Actions for my own repos).
 
 ---
 
