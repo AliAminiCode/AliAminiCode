@@ -28,12 +28,6 @@ class AliAmini:
 
 ---
 
-### 🧭 how I got here
-
-I didn't come into this through a CS degree — I came in through building things, breaking them, writing ~900 pages of notes about why they broke, and building them again. That's still how I learn.
-
----
-
 ### 🛠️ what I actually use
 
 <div align="center">
